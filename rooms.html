@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Room Management</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body onload="checkLogin(); displayRooms();">
+
+
+<div class="sidebar">
+
+<h2>🏨 Grand Hotel</h2>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="rooms.html">Rooms</a>
+
+<a href="customers.html">Customers</a>
+
+<a href="booking.html">Booking</a>
+
+<a href="bill.html">Billing</a>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+
+
+<div class="main">
+
+<h1>Room Management</h1>
+
+
+<input id="roomNo" placeholder="Room Number">
+
+
+<input id="roomType" placeholder="Room Type">
+
+
+<button onclick="addRoom()">
+Add Room
+</button>
+
+
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Room No</th>
+
+<th>Type</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+<tbody id="roomList">
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

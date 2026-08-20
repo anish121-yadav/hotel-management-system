@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+
+<title>Room Booking</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body onload="checkLogin(); displayBooking();">
+
+
+
+<div class="sidebar">
+
+
+<h2>🏨 Grand Hotel</h2>
+
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="rooms.html">Rooms</a>
+
+<a href="customers.html">Customers</a>
+
+<a href="booking.html">Booking</a>
+
+<a href="bill.html">Billing</a>
+
+
+<button onclick="logout()">
+Logout
+</button>
+
+
+</div>
+
+
+
+
+<div class="main">
+
+
+<h1>
+Room Booking
+</h1>
+
+
+
+<input id="guest"
+placeholder="Guest Name">
+
+
+<input id="room"
+placeholder="Room Number">
+
+
+<input id="amount"
+placeholder="Booking Amount">
+
+
+
+<button onclick="saveBooking()">
+
+Confirm Booking
+
+</button>
+
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>Guest</th>
+
+<th>Room</th>
+
+<th>Amount</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="bookingList">
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
